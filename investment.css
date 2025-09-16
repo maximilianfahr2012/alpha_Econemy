@@ -1,0 +1,84 @@
+:root {
+  --darkblue: #120052;
+  --glass: rgba(20, 40, 100, 0.25);
+  --border-glass: rgba(255, 255, 255, 0.2);
+  --neon: #dfdfdf;
+  --neon2: #00ffe5;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--darkblue);
+  color: #fff;
+  text-align: center;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Hero */
+.hero {
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hero .logo {
+  max-width: 250px; /* Logo groß möglich */
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-size: 3rem;
+  color: var(--neon);
+  text-shadow: 0 0 20px var(--neon), 0 0 40px var(--neon2);
+  margin: 10px 0;
+}
+.hero p {
+  font-size: 1.3rem;
+  color: #ccc;
+}
+
+/* Glasbox allgemein */
+.glass-box {
+  background: var(--glass);
+  backdrop-filter: blur(15px);
+  border: 1px solid var(--border-glass);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 700px;
+  color: #fff;
+  animation: fadeIn 1.5s ease;
+}
+
+/* Stock Box */
+.stock-box {
+  width: 90%;
+  max-width: 800px;
+}
+.stock-box h2 {
+  margin-bottom: 20px;
+  color: var(--neon);
+}
+
+/* Investment Bilder */
+.invest-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+  background: rgba(0,0,0,0.6);
+  padding: 30px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

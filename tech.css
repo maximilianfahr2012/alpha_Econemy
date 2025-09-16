@@ -1,0 +1,71 @@
+:root {
+  --violett: rgba(120, 50, 200, 0.3);
+  --hellblau: rgba(7, 143, 247, 0.3);
+  --grau: rgba(200, 200, 200, 0.2);
+  --border: rgba(255, 255, 255, 0.25);
+  --text-neon: #4a00aa98;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #fff;
+  background: linear-gradient(135deg, #0a0020, #120040, #1a0055);
+  text-align: center;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+
+  /* Schaltkreis Muster */
+  background-image: url("data:image/svg+xml;utf8,<svg width='40' height='40' xmlns='http://www.w3.org/2000/svg'><rect x='0' y='0' width='2' height='40' fill='%23a0a0ff' opacity='0.06'/><rect x='0' y='0' width='40' height='2' fill='%23a0a0ff' opacity='0.06'/></svg>");
+}
+
+/* Hero */
+.hero {
+  padding: 60px 20px;
+}
+.logo {
+  max-width: 200px;
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-size: 3rem;
+  color: var(--text-neon);
+  text-shadow: 0 0 20px #7af, 0 0 40px #a0f;
+}
+.hero p {
+  font-size: 1.3rem;
+  color: #ccc;
+}
+
+/* Glasbox */
+.glass-box {
+  background: linear-gradient(135deg, var(--violett), var(--hellblau), var(--grau));
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  padding: 30px;
+  margin: 40px auto;
+  max-width: 800px;
+  animation: fadeIn 1.5s ease;
+}
+
+.img-box {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+  background: rgba(0,0,0,0.6);
+  padding: 30px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}

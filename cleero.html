@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claro Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cleero.css">
+</head>
+<body>
+
+<!-- Login -->
+<div id="login">
+    <img src="Herunterladen (1).png" alt="Claro Logo">
+    <h1>Login zu Claro</h1>
+    <input type="text" id="username" placeholder="Benutzername"><br>
+    <input type="password" id="password" placeholder="Passwort"><br>
+    <button onclick="login()">Login</button>
+    <p id="error"></p>
+</div>
+
+<!-- Dashboard -->
+<div id="dashboard">
+
+    <!-- Logo -->
+    <div id="dashboard-logo">
+        <img src="Herunterladen (1).png" alt="Claro Logo">
+    </div>
+
+    <!-- Stats -->
+    <div id="stats">
+        <p>Akku: <span id="battery">100%</span></p>
+        <p>Aufgeräumte Räume: <span id="cleaned-rooms">0</span>/5</p>
+        <p>Kleidung gesammelt: <span id="clothes-collected">0</span></p>
+        <p>Wäsche erledigt: <span id="laundry-done">0</span></p>
+        <p>Müll entsorgt: <span id="trash-done">0</span></p>
+    </div>
+
+    <!-- Hauskarte -->
+    <div id="house-map">
+        <img src="cleero.jpg" alt="Haus Grundriss">
+        <div class="room" data-name="Wohnzimmer" style="top:50px; left:60px; width:150px; height:100px;"></div>
+        <div class="room" data-name="Küche" style="top:50px; left:230px; width:150px; height:100px;"></div>
+        <div class="room" data-name="Schlafzimmer" style="top:180px; left:60px; width:150px; height:100px;"></div>
+        <div class="room" data-name="Büro" style="top:180px; left:230px; width:150px; height:100px;"></div>
+        <div class="room" data-name="Bad" style="top:310px; left:60px; width:150px; height:100px;"></div>
+    </div>
+
+    <!-- OK Anzeige -->
+    <div id="ok-sign">✔ OK</div>
+
+    <!-- Kamera -->
+    <div id="camera">
+      <video id="video" autoplay></video><br>
+      <button id="detect-button">Kleidung erkennen</button>
+    </div>
+</div>
+
+<script src="cleero.js"></script>
+</body>
+</html>
+

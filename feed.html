@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agrophied — Mischfutterwagen Dashboard</title>
+<link rel="stylesheet" href="mischfutter.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <img src="logo12.jpg" alt="Agrophied Logo" class="logo">
+  <h1 class="brand">Mischfutterwagen Dashboard</h1>
+  <button id="settingsBtn" class="settings-btn">⚙️</button>
+</header>
+
+<main>
+  <!-- LOGIN -->
+  <section id="loginSection" class="center-section">
+    <div class="glass-box login-box dark">
+      <h2>Anmelden</h2>
+      <form id="loginForm" autocomplete="off">
+        <input id="username" type="text" placeholder="Benutzername" required>
+        <input id="password" type="password" placeholder="Passwort" required>
+        <input id="email" type="email" placeholder="E-Mail-Adresse" required>
+        <button type="submit" class="primary">Login</button>
+        <p id="loginMessage" class="message"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section id="dashboardSection" class="hidden">
+    <div class="container">
+
+      <!-- Aktuelles Gewicht -->
+      <div class="glass-box glowing-box">
+        <h2>Aktuelles Gewicht</h2>
+        <p class="big" id="currentWeight">0 kg</p>
+        <div class="progress-wrap">
+          <div id="fillBar" class="progress-fill" style="width:0%"></div>
+        </div>
+        <p class="muted">Max. Kapazität: <span id="maxKiloDisplay">5000</span> kg</p>
+      </div>
+
+      <!-- Rotierende Mischblätter -->
+      <div class="glass-box glowing-box">
+        <h2>Mischer (Blätter)</h2>
+        <div class="blades-wrap">
+          <div class="blades" id="blades">
+            <div class="blade blade1"></div>
+            <div class="blade blade2"></div>
+            <div class="blade blade3"></div>
+          </div>
+        </div>
+        <p>Drehgeschwindigkeit: <span id="speedValue">50</span> U/min</p>
+        <input id="speedSlider" type="range" min="10" max="200" value="50">
+      </div>
+
+      <!-- Füllstand einstellen -->
+      <div class="glass-box glowing-box">
+        <h2>Füllstand einstellen</h2>
+        <div class="controls">
+          <button id="decreaseBtn" class="circle">−</button>
+          <span class="capacity-display"><span id="capacityValue">0</span> kg</span>
+          <button id="increaseBtn" class="circle">+</button>
+        </div>
+        <div class="step-controls">
+          <button class="step" data-step="-100">−100 kg</button>
+          <button class="step" data-step="+100">+100 kg</button>
+          <button class="step" data-step="+500">+500 kg</button>
+        </div>
+      </div>
+
+      <!-- Fräse-Steuerung -->
+      <div class="glass-box glowing-box">
+        <h2>Fräse-Steuerung</h2>
+        <div class="controls">
+          <button id="fraiseOn" class="primary">Fräse anschalten</button>
+          <button id="fraiseOff" class="primary">Fräse ausschalten</button>
+          <button id="fraiseUp" class="primary">Fräse hochfahren</button>
+          <button id="fraiseDown" class="primary">Fräse herunterfahren</button>
+        </div>
+        <p id="fraiseStatus" class="muted">Status: aus</p>
+      </div>
+
+      <!-- Förderband-Steuerung -->
+      <div class="glass-box glowing-box">
+        <h2>Förderband-Steuerung</h2>
+        <div class="controls">
+          <button id="bandStart" class="primary">Förderband starten</button>
+          <button id="bandStop" class="primary">Förderband stoppen</button>
+          <button id="bandUp" class="primary">Förderband hochfahren</button>
+          <button id="bandDown" class="primary">Förderband herunterfahren</button>
+        </div>
+        <p id="bandStatus" class="muted">Status: gestoppt</p>
+      </div>
+
+      <!-- Logout -->
+      <div class="glass-box glowing-box">
+        <button id="logoutBtn" class="primary outline">Abmelden</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SETTINGS MODAL -->
+  <div id="settingsModal" class="modal hidden">
+    <div class="modal-content glass-box glowing-box">
+      <h2>Einstellungen</h2>
+      <label>Alte E-Mail-Adresse:</label>
+      <input type="email" id="oldEmail" placeholder="E-Mail">
+      <label>Neue E-Mail-Adresse:</label>
+      <input type="email" id="newEmail" placeholder="Neue E-Mail">
+      <button id="changeEmailBtn" class="primary">E-Mail ändern</button>
+      <hr>
+      <h3>Premium-Version</h3>
+      <p>Pro-Version für 19,99€ / Monat</p>
+      <button id="buyProBtn" class="primary">Premium freischalten</button>
+      <button id="closeSettingsBtn" class="primary outline">Schließen</button>
+    </div>
+  </div>
+</main>
+
+<script src="mischfutter.js"></script>
+</body>
+</html>

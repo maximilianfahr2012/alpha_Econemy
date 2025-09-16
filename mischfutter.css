@@ -1,0 +1,119 @@
+:root {
+  --header-color: #8F0000;
+  --glass-color: rgba(185,2,2,0.7);
+  --glass-color-dark: rgba(153,0,0,0.85);
+  --accent: #5a0000;
+  --text-white: #ffffff;
+}
+
+/* Basis */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #fff;
+  color: #000;
+  text-align: center;
+}
+
+/* Header */
+.header {
+  background: var(--header-color);
+  color: var(--text-white);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+.header .logo { max-width: 100px; }
+.settings-btn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.settings-btn:hover { background: #720000; }
+
+/* Zentrierung */
+.center-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+}
+
+/* Glas-Box */
+.glass-box {
+  margin: 20px auto;
+  padding: 25px;
+  max-width: 500px;
+  border-radius: 15px;
+  background: var(--glass-color);
+  color: var(--text-white);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.3);
+  box-shadow: 0 0 20px rgba(255,255,255,0.5), 0 10px 25px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.glass-box:hover { transform: translateY(-5px); box-shadow: 0 0 30px rgba(255,255,255,0.8), 0 15px 30px rgba(0,0,0,0.6); }
+
+/* Login */
+.login-box input, input[type=email], input[type=text], input[type=password] {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+}
+.primary {
+  background: var(--accent);
+  color: var(--text-white);
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.primary:hover { background: #cc0000; }
+.primary.outline { background: transparent; border: 2px solid var(--accent); }
+
+/* Dashboard */
+.big { font-size: 2rem; font-weight: bold; }
+.muted { color: rgba(255,255,255,0.7); font-size: 0.9rem; }
+
+/* Progress Bar */
+.progress-wrap { width: 100%; height: 20px; background: rgba(255,255,255,0.2); border-radius: 10px; overflow: hidden; margin: 15px 0; }
+.progress-fill { height: 100%; background: var(--accent); transition: width 0.3s ease-in-out; }
+
+/* Blades */
+.blades-wrap { display: flex; justify-content: center; margin: 20px 0; }
+.blades { width: 120px; height: 120px; position: relative; animation: spin 2s linear infinite; }
+.blade { position: absolute; width: 50%; height: 10px; background: var(--accent); top: 50%; left: 50%; transform-origin: left center; border-radius: 4px; }
+.blade1 { transform: rotate(0deg); }
+.blade2 { transform: rotate(120deg); }
+.blade3 { transform: rotate(240deg); }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+/* Controls */
+.controls { display: flex; justify-content: center; align-items: center; gap: 10px; flex-wrap: wrap; }
+.controls .circle { background: var(--accent); color: white; padding: 10px 15px; border-radius: 8px; cursor: pointer; font-size: 1rem; }
+.step { margin: 5px; padding: 8px 15px; border-radius: 8px; background: var(--accent); color: white; cursor: pointer; }
+.step:hover { background: #cc0000; }
+
+/* Modal */
+.modal {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6); display: flex; justify-content: center; align-items: center;
+}
+.modal-content { max-width: 400px; width: 90%; padding: 20px; border-radius: 15px; background: var(--glass-color-dark); color: var(--text-white); }
+.hidden { display: none; }
+
+/* Glowing Box Effekt */
+.glowing-box {
+  box-shadow: 0 0 15px rgba(255,255,255,0.5), 0 8px 20px rgba(0,0,0,0.5);
+}

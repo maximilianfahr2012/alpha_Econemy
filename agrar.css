@@ -1,0 +1,139 @@
+/* Basis */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #000;
+  text-align: center;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  padding: 20px 30px;
+  background: #024D00;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { max-width: 120px; }
+.menu-toggle { font-size: 2rem; cursor: pointer; }
+
+/* Overlay Menü */
+.overlay {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: rgba(9, 56, 0, 0.9);
+  overflow-x: hidden;
+  transition: 0.5s;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.overlay a {
+  padding: 15px;
+  font-size: 1.5rem;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.overlay a:hover { color: #00ff88; }
+
+/* Hero */
+.hero {
+  padding: 80px 20px;
+}
+.hero h1 { font-size: 2.5rem; margin:0; color:#004400; }
+.hero p { font-size:1.2rem; color:#006600; }
+
+/* Produkte */
+.products {
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.product-scroller {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px 0;
+  flex-wrap: wrap;
+}
+.product-box {
+  min-width: 180px;
+  max-width: 220px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(15px);
+  padding: 10px;
+  cursor: pointer;
+  text-align: center;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+.product-box:hover { transform: scale(1.05); }
+.product-box img {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 10px;
+  margin: 0 auto;
+}
+.product-box h3 {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #004400;
+  text-align: center;
+}
+
+/* 3D Modell Popup */
+.model-popup {
+  display: none;
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(5px);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  flex-direction: column;
+}
+#model-container { width: 600px; height: 400px; }
+.color-picker { margin-top:10px; }
+.color-picker button {
+  width:30px;
+  height:30px;
+  border:none;
+  border-radius:50%;
+  cursor:pointer;
+  margin:0 5px;
+}
+
+/* Footer */
+footer {
+  padding: 40px 20px;
+  background:#004400;
+  color:#fff;
+}
+.partners {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+.partners img {
+  max-width:80px;
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+.partners img:hover { filter: grayscale(0%); }

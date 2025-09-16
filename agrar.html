@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpha Agrar Technik</title>
+  <link rel="stylesheet" href="agrar.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <img src="logo98.jpg" alt="Logo" class="logo">
+    <div class="header-actions">
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+    </div>
+  </header>
+
+  <!-- Overlay Menü -->
+  <nav class="overlay" id="overlay">
+    <a href="#hero">Start</a>
+    <a href="#products">Produkte</a>
+    <a href="#footer">Affiliate Logos</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <h1>Alpha Agrar Technik</h1>
+    <p>Innovative Technik für die Landwirtschaft</p>
+  </section>
+
+  <!-- Produkte Section -->
+  <section class="products" id="products">
+    <h2>Unsere Produkte</h2>
+    <div class="product-scroller">
+      <!-- Produkt 1 -->
+      <div class="product-box" data-model="model1.gltf">
+        <img src="90.jpg" alt="Produkt 1">
+        <h3>Produkt 1</h3>
+      </div>
+      <!-- Produkt 2 -->
+      <div class="product-box" data-model="model2.gltf">
+        <img src="prod3.jpg" alt="Produkt 2">
+        <h3>Produkt 2</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3D Modell Popup -->
+  <div class="model-popup" id="model-popup">
+    <span class="close-btn" id="close-model">&times;</span>
+    <div id="model-container"></div>
+    <div class="color-picker">
+      <button data-color="#00ff00" style="background:#00ff00;"></button>
+      <button data-color="#008000" style="background:#008000;"></button>
+      <button data-color="#004400" style="background:#004400;"></button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="partners">
+      <a href="feed.html" target="_blank"><img src="logo12.jpg" alt="Affiliate 2"></a>
+      <a href="farm.html" target="_blank"><img src="logo21.jpg" alt="Affiliate 3"></a>
+    </div>
+    <p>&copy; 2025 Agrar Business. Alle Rechte vorbehalten.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.152.0/examples/js/loaders/GLTFLoader.js"></script>
+  <script src="agrar.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+:root {
+  --header-color: #040052;
+  --glass-bg: #040052;
+  --accent: #1b0066;
+  --text-white: #ffffff;
+}
+
+/* Basis */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #000;
+  text-align: center;
+}
+
+/* Zentrierung */
+.center-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Glas-Kästen */
+.glass-box {
+  margin: 20px auto;
+  padding: 25px;
+  max-width: 400px;
+  border-radius: 15px;
+  background: var(--glass-bg);
+  color: var(--text-white);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+  position: relative;
+  border: 2px solid white; /* weiße Ecken für 3D */
+  box-shadow: 0 4px 15px rgba(255,255,255,0.3), 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Glas-Kästen Fullscreen */
+.full-screen {
+  position: fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+.full-screen-box {
+  width: 90%;
+  max-width: 600px;
+  border-radius: 20px;
+}
+
+/* Logo */
+.logo {
+  max-width: 120px;
+  margin-bottom: 10px;
+}
+
+/* Inputs & Buttons mit 3D-Effekt */
+input[type="email"], input[type="password"], input[type="number"], input[type="datetime-local"] {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid white;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  font-size: 1rem;
+}
+
+input[type="email"]::placeholder,
+input[type="password"]::placeholder,
+input[type="number"]::placeholder,
+input[type="datetime-local"]::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+button.primary {
+  background: var(--accent);
+  color: var(--text-white);
+  border: 2px solid white;
+  border-radius: 8px;
+  padding: 12px;
+  width: 80%;
+  margin: 10px auto;
+  cursor: pointer;
+  font-size: 1rem;
+  box-shadow: 2px 2px 8px rgba(255,255,255,0.6);
+  transition: all 0.2s;
+}
+button.primary:hover {
+  background: #000155;
+  transform: translateY(-2px);
+}
+button.primary.outline {
+  background: transparent;
+}
+
+/* Beregner */
+.beregner {
+  max-width: 150px;
+  cursor: pointer;
+  margin: 10px 0;
+}
+
+/* Timer / Wecker */
+#sensorOutput p, .muted {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: white;
+}
+
+.hidden { display: none; }
